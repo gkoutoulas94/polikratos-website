@@ -165,3 +165,5 @@ programmaticx.ai, 84448, RESELLER, b42d42eb28400efa
 thunder-monetize.com, 2158729563, RESELLER
 toponad.com, 165535463cfb70, RESELLER, 1d49fe424a1a456d
 thebrave.io, 1234634, RESELLER, c25b2154543746ac
+
+vungle.com, 6b0f0c47824b51cafc15359a, DIRECT, c107d686becd2d77
